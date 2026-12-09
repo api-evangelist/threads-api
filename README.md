@@ -1,4 +1,4 @@
-# Threads
+# Threads (threads-api)
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,172 +66,72 @@
 
 The Meta Threads API enables developers to build integrations for the Threads social media platform. It supports publishing text, image, video, carousel, and quote posts, reading and managing replies, accessing profile information, retrieving media insights, and managing account settings. Authentication uses OAuth 2.0 with scoped access tokens.
 
-**Areas:** Social · Social Network · Meta · Publishing · Media
+**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/threads-api/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/threads-api/refs/heads/main/apis.yml)
 
-## Threads on APIs.io
+## Scope
 
-Everything profiled for Threads is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/threads-api/](https://apis.io/providers/threads-api/)** — or go straight to one of the APIs or properties below.
+- **Type:** Index
+- **Position:** Consumer
+- **Access:** 3rd-Party
 
-### APIs (9)
+## Tags
 
-- [Threads Authorization API](https://apis.io/apis/threads-api/threads-api-authorization-api/) — Authorization is a required step to get the necessary user permissions to act on behalf of the user. Please take a look at the [walkthrough of the…
-- [Threads Post to Threads > Quote Threads Posts API](https://apis.io/apis/threads-api/threads-api-post-to-threads-quote-threads-posts-api/) — This folder will enable you to: 1. Create a Media Container. The API will return a Media Container ID which will be used in the second step. 2. Publish a…
-- [Threads Post to Threads > Repost Threads Posts API](https://apis.io/apis/threads-api/threads-api-post-to-threads-repost-threads-posts-api/) — This folder will enable you to repost an original Threads post.
-- [Threads Read And Manage Threads > Read and Manage Threads Replies API](https://apis.io/apis/threads-api/threads-api-read-and-manage-threads-read-and-manage-threads-replies-api/) — The Threads Reply Moderation API allows you to read and manage replies to users' own Threads.
-- [Threads Read And Manage Threads > Read Replies Media Objects API](https://apis.io/apis/threads-api/threads-api-read-and-manage-threads-read-replies-media-objects-api/) — This folder will enable you to use the Threads API to retrieve details about a user's own replies.
-- [Threads Read And Manage Threads > Read Threads Insights API](https://apis.io/apis/threads-api/threads-api-read-and-manage-threads-read-threads-insights-api/) — This folder will enable you to use the Threads API to retrieve details about posts and accounts.
-- [Threads Read And Manage Threads > Retrieve Threads Media Objects API](https://apis.io/apis/threads-api/threads-api-read-and-manage-threads-retrieve-threads-media-objects-api/) — This folder will enable you to use the Threads API to retrieve details about posts.
-- [Threads Read And Manage Threads > Retrieve Threads Profiles API](https://apis.io/apis/threads-api/threads-api-read-and-manage-threads-retrieve-threads-profiles-api/) — This folder will enable you to get profile information about a Threads user.
-- [Threads Troubleshooting API](https://apis.io/apis/threads-api/threads-api-troubleshooting-api/) — This folder will enbale you to perform basic toubleshooting.
+- Social
+- Social Networks
+- Meta
+- Publishing
+- Media
 
-### Published properties
+## Timestamps
 
-Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+- **Created:** 2024-11-16
+- **Modified:** 2026-05-19
 
-#### Agentic access (1)
+## APIs
 
-Which operations an agent can call, which act, and which need a human in the loop.
+### Threads API
 
-- [Threads Api Agentic Access](https://apis.io/agentic-access/threads-api/threads-api-agentic-access/)
+The Threads API enables developers to build their own unique integrations, and helps creators and brands manage their Threads presence at scale. Supports single and carousel post publishing, reply management, profile retrieval, media insights, account insights, and publishing quota management. Requires OAuth 2.0 user access tokens with appropriate scopes.
 
-#### JSON Schema (1)
+- **Human URL:** [https://developers.facebook.com/docs/threads/](https://developers.facebook.com/docs/threads/)
+- **Base URL:** `https://graph.threads.net`
 
-The data models the API reads and writes.
+#### Tags
 
-- [Thread](https://apis.io/schemas/threads-api/threads-api-thread/)
+- Social Networks
+- Publishing
+- Media
+- Insights
+- Replies
 
-#### JSON Structure (1)
+#### Properties
 
-Data models expressed in JSON Structure.
-
-- [Threads Api Thread Structure](https://apis.io/json-structure/threads-api/threads-api-thread-structure/)
-
-#### JSON-LD (1)
-
-Linked-data contexts for the provider's vocabulary.
-
-- [Threads Api Context](https://apis.io/jsonld/threads-api/threads-api-context/)
-
-#### Vocabulary (1)
-
-The provider's domain terms, defined.
-
-- [Threads API Vocabulary](https://apis.io/vocabularies/threads-api/threads-api-vocabulary/)
-
-#### Examples (2)
-
-Example requests and responses.
-
-- [Threads Api Get List Threads Example](https://apis.io/examples/threads-api/threads-api-get-list-threads-example/)
-- [Threads Api Get Post Insights Example](https://apis.io/examples/threads-api/threads-api-get-post-insights-example/)
-
-#### Collections (10)
-
-Postman and Open Collection request collections.
-
-- [Threads API](https://apis.io/collections/threads-api/open-threads-api/)
-- [Threads Authorization API](https://apis.io/collections/threads-api/open-threads-api-authorization-api/)
-- [Threads Authorization Post to Threads > Quote Threads Posts API](https://apis.io/collections/threads-api/open-threads-api-post-to-threads-quote-threads-posts-api/)
-- [Threads Authorization Post to Threads > Repost Threads Posts API](https://apis.io/collections/threads-api/open-threads-api-post-to-threads-repost-threads-posts-api/)
-- [Threads Authorization Read And Manage Threads > Read and Manage Threads Replies API](https://apis.io/collections/threads-api/open-threads-api-read-and-manage-threads-read-and-manage-threads-replies-api/)
-- [Threads Authorization Read And Manage Threads > Read Replies Media Objects API](https://apis.io/collections/threads-api/open-threads-api-read-and-manage-threads-read-replies-media-objects-api/)
-- [Threads Authorization Read And Manage Threads > Read Threads Insights API](https://apis.io/collections/threads-api/open-threads-api-read-and-manage-threads-read-threads-insights-api/)
-- [Threads Authorization Read And Manage Threads > Retrieve Threads Media Objects API](https://apis.io/collections/threads-api/open-threads-api-read-and-manage-threads-retrieve-threads-media-objects-api/)
-- [Threads Authorization Read And Manage Threads > Retrieve Threads Profiles API](https://apis.io/collections/threads-api/open-threads-api-read-and-manage-threads-retrieve-threads-profiles-api/)
-- [Threads Authorization Troubleshooting API](https://apis.io/collections/threads-api/open-threads-api-troubleshooting-api/)
-
-#### Governance rules (2)
-
-Spectral rulesets for the provider's contracts.
-
-- [Threads — jsonschema rules](https://apis.io/rules/threads-api/threads-api-jsonschema-spectral-rules/)
-- [Threads API Rules](https://apis.io/rules/threads-api/threads-api-rules/)
-
-#### Security (3)
-
-Authentication, trust centre, and vulnerability disclosure.
-
-- [Threads Api Authentication](https://apis.io/security/threads-api/threads-api-authentication/)
-- [Threads Api Domain Security](https://apis.io/security/threads-api/threads-api-domain-security/)
-- [Threads Api Vulnerability Disclosure](https://apis.io/security/threads-api/threads-api-vulnerability-disclosure/)
-
-#### Plans and pricing (1)
-
-Published plans, tiers and prices.
-
-- [Threads Api Plans Pricing](https://apis.io/plans/threads-api/threads-api-plans-pricing/)
-
-#### Rate limits (1)
-
-Published request limits.
-
-- [Threads Api Rate Limits](https://apis.io/rate-limits/threads-api/threads-api-rate-limits/)
-
-#### FinOps (1)
-
-What the API costs to run, by operation.
-
-- [Threads Api Finops](https://apis.io/finops/threads-api/threads-api-finops/)
-
-## Where to find this API
-
-Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
-
-- [Website](https://www.threads.net/)
-- [Getting started](https://developers.facebook.com/docs/threads/get-started)
+- [Documentation](https://developers.facebook.com/docs/threads/)
+- [OpenAPI](openapi/threads-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
+- [Postman Collection](collections/threads-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
+- [Open Collection](collections/threads-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Postman Collection](https://www.postman.com/meta/threads/collection/dht3nzz/threads-api?action=share&creator=35240) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
+- [Getting Started](https://developers.facebook.com/docs/threads/get-started)
+- [Authentication](https://developers.facebook.com/docs/threads/get-started/get-access-tokens-and-permissions)
+- [Webhooks](https://developers.facebook.com/docs/threads/webhooks)
 - [Changelog](https://developers.facebook.com/docs/threads/changelog)
-- [Terms of service](https://developers.facebook.com/terms/)
-- [Privacy policy](https://www.facebook.com/privacy/policy/)
+- [Postman Workspace](https://www.postman.com/meta/threads/overview)
+- [JSON Schema](json-schema/threads-api-thread-schema.json) — [JSON Schema](https://json-schema.org/specification)
 
-## API Evangelist rating
+## Common Properties
 
-**Kin Score 39.1** — thin · rubric 0.24.0 · scored 2026-10-17
+- [LinkedIn](https://www.linkedin.com/company/threads-meta)
+- [Website](https://www.threads.net/)
+- [Developer Portal](https://developers.facebook.com/docs/threads/)
+- [Getting Started](https://developers.facebook.com/docs/threads/get-started)
+- [Authentication](https://developers.facebook.com/docs/threads/get-started/get-access-tokens-and-permissions)
+- [Changelog](https://developers.facebook.com/docs/threads/changelog)
+- [Webhooks](https://developers.facebook.com/docs/threads/webhooks)
+- [Postman Workspace](https://www.postman.com/meta/threads/overview)
+- [Terms of Service](https://developers.facebook.com/terms/)
+- [Privacy Policy](https://www.facebook.com/privacy/policy/)
 
-| Facet | Score |
-|---|---|
-| Discoverability | 66.1 |
-| Contract quality | 50.1 |
-| Contract governance | 13.6 |
-| Operational transparency | 31.6 |
-| Developer ergonomics | 47.6 |
-| Access clarity | 18.4 |
+## Maintainers
 
-**Agent readiness 26.8** — agent-aware
-
-| Agent-readiness dimension | Result |
-|---|---|
-| Spec Presence | yes |
-| Agentic Access | derived (partial credit) |
-| Reversibility Documented | — |
-| MCP Server | — |
-| Auth Clarity | bearer (partial credit) |
-| Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | verified |
-| Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | unknown |
-| Agent Skills | — |
-| Well Known Catalog | — |
-| Consent Identity | — |
-| Agent Card | — |
-| Dry Run Mode | — |
-| Delegated Identity | — |
-| Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
-| Agentic Commerce | — |
-
-**Regulatory alignment 26.5** — Horizontal (data, software, accessibility, platform)
-
-The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/threads-api/](https://apis.io/providers/threads-api/).
-
-## How this profile is made
-
-API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
-
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Threads: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
-
-## Open an issue
-
-- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/threads-api/issues/new).
-- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
-- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
+**FN:** Kin Lane
+**Email:** kin@apievangelist.com
